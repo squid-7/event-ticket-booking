@@ -144,8 +144,3 @@ python api_test.py
 
 This script validates the main endpoints, including booking creation, cancellation, and report queries.
 
-## Notes
-
-- The local database must be loaded with `schema.sql` and `seed.sql` before running.
-- Environment variables are managed in `.env`.
-- The repository has been pushed to GitHub at `https://github.com/squid-7/event-ticket-booking`.
